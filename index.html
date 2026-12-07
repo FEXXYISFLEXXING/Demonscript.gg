@@ -1,0 +1,39 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Demon Scripts</title>
+<style>
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 35px;
+}
+h1 { color: #ff2020; }
+pre {
+  background: #191919;
+  padding: 20px;
+  border: 1px solid #ff2020;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+button {
+  background: #c00000;
+  color: white;
+  border: 0;
+  padding: 14px 25px;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<h1>DEMON SCRIPTS</h1>
+<p>Welcome to Demon Scripts</p>
+<h3>Your Script</h3>
+<pre id="script">loadstring(game:HttpGet("https://project-reverse.org/api/run/cb9e28c9593249ee84d2f043e497c6cd"))()</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('script').innerText)">COPY SCRIPT</button>
+</body>
+</html>
